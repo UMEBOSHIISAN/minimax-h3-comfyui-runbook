@@ -1,0 +1,4 @@
+A silver-haired girl in a white outfit rides a small scooter along a seaside road at sunset, ocean and Enoshima island in the background, cinematic, smooth motion
+
+# Used with: workflows/t2v_scooter_sunset.json
+# length 124 (5.17 s @ 24 fps), seed 2026111905

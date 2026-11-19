@@ -1,0 +1,22 @@
+# Local environment config (real hosts/accounts live here, never in git)
+scripts/config.sh
+config.sh
+
+# Model weights (tens of GB; fetch from Hugging Face, see README)
+*.safetensors
+*.gguf
+*.ckpt
+*.pth
+models/
+
+# Generated media and run outputs
+*.mp4
+*.webm
+*.mov
+run-output/
+output/
+
+# Logs and scratch
+*.log
+/tmp/
+__pycache__/

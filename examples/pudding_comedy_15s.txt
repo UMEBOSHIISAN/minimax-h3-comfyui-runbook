@@ -1,0 +1,7 @@
+Japanese TV anime style, Kadokawa anime look, bright slice-of-life comedy. Morning kitchen scene. A teenage girl with long silver hair opens the refrigerator and spots the last pudding cup. She whispers excitedly in Japanese: 「あ、最後のプリン。今日こそ私の…」 As she reaches for it, her little sister snatches it first and eats it in one bite, saying cheerfully in Japanese: 「あ、姉ちゃんの？ごめーん」 The older sister freezes, then sighs in Japanese: 「三個入り買ったのに、三個ともあんたやん」 Comedic timing, expressive faces, the little sister chewing innocently. All dialogue spoken in Japanese by young female voices.
+
+# Used with: workflows/t2v_pudding_comedy_15s.json
+# length 361 (15.08 s @ 24 fps), seed 2026111907
+# Dialogue notes: lines are written inline in the prompt, quoted with 「」,
+# each preceded by who speaks and in what manner, and the prompt closes with
+# an explicit "spoken in Japanese" instruction. See docs/RUNBOOK.md §7.

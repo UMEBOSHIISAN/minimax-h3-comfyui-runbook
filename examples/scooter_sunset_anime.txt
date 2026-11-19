@@ -1,0 +1,5 @@
+Japanese anime style, cel shaded: a silver-haired girl in a white outfit rides a small scooter along a seaside road at sunset, ocean and Enoshima island in the background, vibrant colors, smooth motion
+
+# Used with: workflows/t2v_scooter_sunset_anime.json
+# Same scene as scooter_sunset.txt; only the style wording, seed (2026111906)
+# and output prefix differ.
