@@ -1,4 +1,8 @@
-# Example configuration. Copy to config.sh and edit for your environment.
+# Example configuration. Copy to config.sh and edit for your environment:
+#     cp scripts/config.example.sh scripts/config.sh
+# The scripts do not read config.sh by themselves. Load it into the shell
+# before running them, in the same shell session:
+#     source scripts/config.sh
 # Nothing in this repository contains real hostnames, addresses or accounts;
 # every environment-specific value lives in your local config.sh (gitignored).
 

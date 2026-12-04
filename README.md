@@ -73,4 +73,6 @@ examples/            使用したプロンプト ×3（日本語台詞の例つ�
 
 ワークフロー3本の差分はプロンプト・length・seed・出力名だけで、ノード構成は同一。
 環境固有の値（ホスト名・アドレス・アカウント）はリポジトリに含めず、
-`scripts/config.example.sh` をコピーしてローカル設定する形式にしてある。
+`scripts/config.example.sh` を `scripts/config.sh` にコピーしてローカル設定する形式にしてある。
+スクリプトは `config.sh` を自動で読まないので、実行するシェルで `source scripts/config.sh` を先に実行すること
+（`COMFY_API_BASE` などの環境変数が設定される）。
