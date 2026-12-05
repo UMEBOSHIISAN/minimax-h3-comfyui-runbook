@@ -68,7 +68,10 @@ def main():
         try:
             history = get_json(args.api_base + "/history/" + pid)
         except Exception:
-            continue  # transient read failure; keep waiting
+            # Transient read failure: treat as "not finished yet". Fall through
+            # so the timeout check below still runs; a continue here would skip
+            # it and keep polling forever while the server is unreachable.
+            history = {}
         if pid in history:
             entry = history[pid]
             st = entry.get("status", {})
