@@ -55,8 +55,8 @@ def main():
     try:
         resp = post_json(args.api_base + "/prompt", {"prompt": workflow})
     except Exception as e:
-        json.dump({"status": "submit_failed", "error": str(e)[:1000]},
-                  open(result_path, "w"), indent=1)
+        with open(result_path, "w") as f:
+            json.dump({"status": "submit_failed", "error": str(e)[:1000]}, f, indent=1)
         raise
 
     pid = resp["prompt_id"]
@@ -89,7 +89,8 @@ def main():
             result["wall_sec"] = round(time.time() - t0, 1)
             break
 
-    json.dump(result, open(result_path, "w"), indent=1)
+    with open(result_path, "w") as f:
+        json.dump(result, f, indent=1)
     print(json.dumps(result)[:1200], flush=True)
     return 0 if result.get("status") == "success" else 1
 
