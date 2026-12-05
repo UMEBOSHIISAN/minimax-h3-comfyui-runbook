@@ -19,7 +19,8 @@ rm -f "$WORK_DIR/vram_stop" "$WORK_DIR/vram_peak.txt"
 : > "$WORK_DIR/vram.log"
 max=0
 while [ ! -f "$WORK_DIR/vram_stop" ]; do
-  v=$(nvidia-smi --query-gpu=memory.used --format=csv,noheader,nounits 2>/dev/null)
+  # Sum over all GPUs (one line per GPU), so multi-GPU hosts give one number.
+  v=$(nvidia-smi --query-gpu=memory.used --format=csv,noheader,nounits 2>/dev/null | awk '{s+=$1} END{if (NR) print s}')
   if [ -n "$v" ]; then
     echo "$(date +%s) $v" >> "$WORK_DIR/vram.log"
     if [ "$v" -gt "$max" ]; then
